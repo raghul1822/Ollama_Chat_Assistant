@@ -1,4 +1,4 @@
-# Ollama Chat Assistant
+## Ollama Chat Assistant
 
 <p align="center">
   A Local AI Chat Application Built with Python, Ollama and Streamlit
@@ -22,7 +22,7 @@
 
 ---
 
-## Overview
+### Overview
 
 Ollama Chat Assistant is a Python-based application that integrates locally hosted Large Language Models (LLMs) through the Ollama REST API.
 
@@ -31,7 +31,7 @@ It provides two ways to interact with local AI models:
 - **Basic Python Application:** Send prompts and receive AI-generated responses through the terminal.
 - **Streamlit Chat Application:** Interact with installed Ollama models through a browser-based chat interface with streaming responses.
 
-## Features
+### Features
 
 - Local LLM integration using Ollama.
 - Python-based REST API communication.
@@ -43,7 +43,7 @@ It provides two ways to interact with local AI models:
 - Session-based conversation history.
 - Basic API error handling.
 
-## Technology Stack
+### Technology Stack
 
 <p align="center">
   <a href="https://www.python.org/">
@@ -72,7 +72,7 @@ It provides two ways to interact with local AI models:
 | uv | Dependency and environment management |
 | Git & GitHub | Version control |
 
-## Project Structure
+### Project Structure
 
 ```text
 Ollama_Chat_Assistant/
@@ -90,14 +90,14 @@ Ollama_Chat_Assistant/
 └── uv.lock
 ```
 
-## Prerequisites
+### Prerequisites
 
 - Python 3.11 or higher
 - [Ollama](https://ollama.com/download)
 - [uv](https://docs.astral.sh/uv/)
 - Git
 
-## Installation
+### Installation
 
 **1. Clone the repository**
 
@@ -137,9 +137,9 @@ ollama list
 
 Make sure Ollama is running before launching the applications.
 
-## Usage
+### Usage
 
-### Basic Python Application
+#### Basic Python Application
 
 Run the terminal-based application:
 
@@ -165,7 +165,7 @@ Local Language Model
 Generated Response
 ```
 
-### Streamlit Chat Application
+#### Streamlit Chat Application
 
 Run the web-based chatbot:
 
@@ -200,17 +200,17 @@ Selected Local Model
 Streaming Response
 ```
 
-## Screenshots
+### Screenshots
 
-### Chat Interface
-
-<!-- Add your actual screenshot here -->
-
-### AI Response
+#### Chat Interface
 
 <!-- Add your actual screenshot here -->
 
-## Configuration
+#### AI Response
+
+<!-- Add your actual screenshot here -->
+
+### Configuration
 
 The basic application currently uses `qwen3:4b` as its default model.
 
@@ -224,7 +224,7 @@ The Streamlit application retrieves available local models for selection.
 
 Explore additional models in the [Ollama Model Library](https://ollama.com/library).
 
-## Troubleshooting
+### Troubleshooting
 
 **Ollama connection error**
 
@@ -253,7 +253,7 @@ uv sync
 uv run python -m streamlit run chat.py
 ```
 
-## Learning Objectives
+### Learning Objectives
 
 - Python application development
 - REST API integration
@@ -264,7 +264,7 @@ uv run python -m streamlit run chat.py
 - Python dependency management
 - Basic AI application architecture
 
-## Future Improvements
+### Future Improvements
 
 - Custom model and server configuration
 - Improved chat interface and controls
@@ -278,11 +278,11 @@ uv run python -m streamlit run chat.py
 
 *These are planned improvements and are not currently implemented features.*
 
-## License
+### License
 
 Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
 
-## Author
+### Author
 
 **Raghul A.**
 
