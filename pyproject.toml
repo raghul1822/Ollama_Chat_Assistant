@@ -1,0 +1,22 @@
+[project]
+name = "ollama_Chat_Assistant"
+version = "0.1.0"
+description = "A local AI chatbot built with Python, Ollama, and Streamlit."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Raghul A." }
+]
+keywords = [
+    "ollama",
+    "python",
+    "streamlit",
+    "llm",
+    "local-ai",
+    "chatbot"
+]
+dependencies = [
+    "requests>=2.32.4",
+    "streamlit>=1.46.0",
+]
