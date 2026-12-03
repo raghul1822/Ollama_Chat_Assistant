@@ -1,256 +1,253 @@
 # Ollama Chat Assistant
 
-A local AI chatbot built with **Python, Ollama, and Streamlit**. Interact with locally running Large Language Models (LLMs) through a simple Python application or an interactive web-based chat interface.
+<p align="center">
+  A Local AI Chat Application Built with Python, Ollama and Streamlit
+</p>
+
+<p align="center">
+  <a href="https://www.python.org/">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  </a>
+  <a href="https://ollama.com/">
+    <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+  </a>
+  <a href="https://streamlit.io/">
+    <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  </a>
+  <a href="https://docs.astral.sh/uv/">
+    <img src="https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=astral&logoColor=white" alt="uv"/>
+  </a>
+  <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT License"/>
+</p>
+
+---
 
 ## Overview
 
-Ollama Chat Assistant is a beginner-friendly project that demonstrates how to integrate locally hosted Large Language Models into Python applications using the Ollama REST API.
+Ollama Chat Assistant is a Python-based application that integrates locally hosted Large Language Models (LLMs) through the Ollama REST API.
 
-The project provides two ways to interact with AI models:
+It provides two ways to interact with local AI models:
 
-- **Basic Python Application:** Send prompts to an Ollama model and receive generated responses through the terminal.
-- **Streamlit Chat Application:** Interact with locally installed Ollama models through a browser-based chat interface with streaming responses.
-
-The main goal is to understand local LLM integration, API communication, Python development, and building AI-powered applications.
+- **Basic Python Application:** Send prompts and receive AI-generated responses through the terminal.
+- **Streamlit Chat Application:** Interact with installed Ollama models through a browser-based chat interface with streaming responses.
 
 ## Features
 
-- Run Large Language Models locally using Ollama.
-- Connect Python applications with the Ollama REST API.
-- Generate AI responses from user prompts.
+- Local LLM integration using Ollama.
+- Python-based REST API communication.
+- Terminal-based text generation.
 - Interactive Streamlit chat interface.
-- Retrieve available locally installed Ollama models.
-- Select an available model from the interface.
-- Stream AI-generated responses.
-- Maintain conversation history during the active Streamlit session.
-- Basic API connection and request error handling.
+- Automatic retrieval of locally installed models.
+- Model selection through the chat interface.
+- Streaming AI-generated responses.
+- Session-based conversation history.
+- Basic API error handling.
 
-## Tech Stack
+## Technology Stack
+
+<p align="center">
+  <a href="https://www.python.org/">
+    <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python"/>
+  </a>
+  <a href="https://ollama.com/">
+    <img src="https://cdn.simpleicons.org/ollama/FFFFFF" height="48" alt="Ollama"/>
+  </a>
+  <a href="https://streamlit.io/">
+    <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="48" alt="Streamlit"/>
+  </a>
+  <a href="https://git-scm.com/">
+    <img src="https://skillicons.dev/icons?i=git" height="48" alt="Git"/>
+  </a>
+  <a href="https://github.com/">
+    <img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"/>
+  </a>
+</p>
 
 | Technology | Purpose |
 |---|---|
 | Python | Application development |
-| Ollama | Local Large Language Models |
-| Streamlit | Interactive web interface |
+| Ollama | Local LLM execution |
+| Streamlit | Web-based chat interface |
 | Requests | HTTP API communication |
-| uv | Python dependency and environment management |
-| Git & GitHub | Version control and project hosting |
+| uv | Dependency and environment management |
+| Git & GitHub | Version control |
 
 ## Project Structure
 
 ```text
 Ollama_Chat_Assistant/
 │
-├── basic.py                  # Basic terminal-based AI application
-├── chat.py                   # Streamlit chatbot application
+├── basic.py
+├── chat.py
 │
 ├── assets/
-│   └── screenshots/          # Application screenshots
+│   └── screenshots/
 │
-├── README.md                 # Project documentation
-├── LICENSE                   # MIT License
-├── .gitignore                # Git ignored files
-├── pyproject.toml             # Project configuration
-└── uv.lock                    # Locked dependencies
+├── README.md
+├── LICENSE
+├── .gitignore
+├── pyproject.toml
+└── uv.lock
 ```
 
 ## Prerequisites
 
-Install the following before running this project:
-
 - Python 3.11 or higher
 - [Ollama](https://ollama.com/download)
 - [uv](https://docs.astral.sh/uv/)
-- Git (optional, for cloning the repository)
+- Git
 
-## Installation and Setup
+## Installation
 
-### 1. Clone the Repository
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/raghul1822/Ollama_Chat_Assistant.git
 ```
 
-### 2. Navigate to the Project
+**2. Navigate to the project directory**
 
 ```bash
 cd Ollama_Chat_Assistant
 ```
 
-### 3. Install Dependencies
-
-Use uv to install the project dependencies:
+**3. Install dependencies**
 
 ```bash
 uv sync
 ```
 
-This creates the project virtual environment and installs the dependencies defined in `pyproject.toml` and `uv.lock`.
-
-### 4. Install and Start Ollama
-
-Download and install Ollama:
-
-https://ollama.com/download
-
-Verify the installation:
+**4. Verify Ollama installation**
 
 ```bash
 ollama --version
 ```
 
-Check the available local models:
-
-```bash
-ollama list
-```
-
-### 5. Download an AI Model
-
-If you don't already have a model installed, download Qwen3 4B:
+**5. Download a language model**
 
 ```bash
 ollama pull qwen3:4b
 ```
 
-Make sure Ollama is running before launching either application.
+Verify installed models:
 
-## Running the Applications
+```bash
+ollama list
+```
 
-### 1. Basic Python Application
+Make sure Ollama is running before launching the applications.
 
-The `basic.py` script demonstrates how to send a prompt to an Ollama model through the REST API and display its response.
+## Usage
 
-Run:
+### Basic Python Application
+
+Run the terminal-based application:
 
 ```bash
 uv run python basic.py
 ```
 
-**Workflow:**
+**Architecture**
 
 ```text
 User Prompt
-    |
-    v
+     |
+     v
 Python Application
-    |
-    v
+     |
+     v
 Ollama REST API
-    |
-    v
+     |
+     v
 Local Language Model
-    |
-    v
-Generated AI Response
-    |
-    v
-Terminal Output
+     |
+     v
+Generated Response
 ```
 
-### 2. Streamlit Chat Application
+### Streamlit Chat Application
 
-The `chat.py` script provides a browser-based chat interface for interacting with locally installed Ollama models.
-
-Run:
+Run the web-based chatbot:
 
 ```bash
 uv run python -m streamlit run chat.py
 ```
 
-After starting the application, open the local URL displayed in your terminal. Streamlit normally provides:
+Open the local URL:
 
 ```text
 http://localhost:8501
 ```
 
-**Workflow:**
+**Architecture**
 
 ```text
 User Message
-    |
-    v
-Streamlit Chat Interface
-    |
-    v
+     |
+     v
+Streamlit Interface
+     |
+     v
 Python Application
-    |
-    v
+     |
+     v
 Ollama REST API
-    |
-    v
-Selected Local LLM
-    |
-    v
-Streaming AI Response
-    |
-    v
-Chat Interface
+     |
+     v
+Selected Local Model
+     |
+     v
+Streaming Response
 ```
+
+## Screenshots
+
+### Chat Interface
+
+<!-- Add your actual screenshot here -->
+
+### AI Response
+
+<!-- Add your actual screenshot here -->
 
 ## Configuration
 
 The basic application currently uses `qwen3:4b` as its default model.
 
-For the Streamlit application, available models are retrieved from the local Ollama installation.
-
-To use another model:
-
-1. Find an available model at https://ollama.com/library.
-2. Download it using `ollama pull MODEL_NAME`.
-3. Select it in the application if it appears in the available model list.
-
-Example:
+To install another model:
 
 ```bash
 ollama pull llama3.2
 ```
 
+The Streamlit application retrieves available local models for selection.
+
+Explore additional models in the [Ollama Model Library](https://ollama.com/library).
+
 ## Troubleshooting
 
-### 1. Cannot Connect to Ollama
+**Ollama connection error**
 
-**Problem:** Python cannot communicate with the Ollama server.
-
-**Solution:**
-
-- Make sure Ollama is installed.
-- Make sure Ollama is running.
-- Verify the local API endpoint:
+Verify that Ollama is running and its local API is accessible:
 
 ```text
 http://localhost:11434
 ```
 
-### 2. Model Not Found
-
-**Problem:** The requested model is not installed.
-
-**Solution:**
+**Model not found**
 
 ```bash
 ollama list
-```
-
-Download the required model:
-
-```bash
 ollama pull qwen3:4b
 ```
 
-### 3. Dependency Installation Issues
-
-**Problem:** Required Python packages are missing.
-
-**Solution:**
+**Dependency issues**
 
 ```bash
 uv sync
 ```
 
-### 4. Streamlit Execution Issues
-
-Run Streamlit through Python:
+**Streamlit execution issues**
 
 ```bash
 uv run python -m streamlit run chat.py
@@ -258,41 +255,32 @@ uv run python -m streamlit run chat.py
 
 ## Learning Objectives
 
-This project provides practical experience with:
-
-- Python application development.
-- REST API integration.
-- HTTP requests and JSON responses.
-- Local Large Language Models.
-- Ollama API integration.
-- Streamlit application development.
-- AI response generation.
-- Streaming responses.
-- Basic AI application architecture.
-- Python project and dependency management.
+- Python application development
+- REST API integration
+- Local Large Language Models
+- Ollama API communication
+- Streamlit application development
+- Streaming AI responses
+- Python dependency management
+- Basic AI application architecture
 
 ## Future Improvements
 
-Potential enhancements planned for future versions:
+- Custom model and server configuration
+- Improved chat interface and controls
+- Clear chat and regenerate response
+- Persistent conversation history
+- Model parameter configuration
+- Improved logging and error handling
+- Automated testing
+- Retrieval-Augmented Generation (RAG)
+- Document-based question answering
 
-- Custom model configuration.
-- Configurable Ollama server URL.
-- Improved chat interface and controls.
-- Clear chat and regenerate response functionality.
-- Conversation export and persistent history.
-- Model parameter configuration.
-- Improved logging and error handling.
-- Automated testing.
-- Retrieval-Augmented Generation (RAG).
-- Document-based question answering.
-
-*Note: These are planned improvements and are not represented as currently implemented features.*
+*These are planned improvements and are not currently implemented features.*
 
 ## License
 
-This project is licensed under the **MIT License**.
-
-See the [LICENSE](LICENSE) file for details.
+Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
 
 ## Author
 
@@ -300,12 +288,20 @@ See the [LICENSE](LICENSE) file for details.
 
 Aspiring AI Engineer | Python Developer
 
-- GitHub: https://github.com/raghul1822
-- LinkedIn: https://linkedin.com/in/raghul-ai
-- Email: raghul202202@gmail.com
+<p>
+  <a href="https://github.com/raghul1822">
+    <img src="https://img.shields.io/badge/GitHub-raghul1822-181717?style=flat-square&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://linkedin.com/in/raghul-ai">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:raghul202202@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 ---
 
-If you find this project useful, consider giving it a ⭐ on GitHub!
-
-**Built with Python, Ollama, and Streamlit.**
+<p align="center">
+  Built with Python, Ollama and Streamlit.
+</p>
